@@ -1,3 +1,4 @@
+import 'package:chat_app/Pages/landing_page.dart';
 import 'package:chat_app/Pages/login_page.dart';
 import 'package:chat_app/Pages/register_page.dart';
 import 'package:flutter/material.dart';
@@ -23,9 +24,10 @@ class TelosApp extends StatelessWidget {
       // ),
       routes: {
         LoginPage.id: (context) => const LoginPage(),
-        RegisterPage.id: (context) =>  RegisterPage(),
+        RegisterPage.id: (context) => const RegisterPage(),
+        LandingPage.id: (context) =>  const LandingPage(),
       },
-      initialRoute: 'LoginPage',
+      initialRoute: LoginPage.id,
     );
   }
 }
