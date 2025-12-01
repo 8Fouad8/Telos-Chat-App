@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "421263536726",
+    "project_id": "telos-chat-app",
+    "storage_bucket": "telos-chat-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421263536726:android:a2ffe2e78d01a97c3e81f7",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2dRI-feWmsTMWIW50XdxaClm_sEfmbaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
