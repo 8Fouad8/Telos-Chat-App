@@ -151,9 +151,10 @@ flutter build web --release
 - Message reactions and emoji support
 - Group chat capabilities
 
-## 📄 License
+## 📄 Screenshots
 
-This project is private and not published to pub.dev.
+![TelosAppDesign](https://github.com/user-attachments/assets/81b10b96-50e0-4d2c-8176-5d17c3ddb59d)
+
 
 ## 👤 Author
 
