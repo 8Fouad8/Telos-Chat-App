@@ -1,3 +1,4 @@
+import 'package:chat_app/Pages/cubits/chat_cubit/chat_cubit.dart';
 import 'package:chat_app/Pages/cubits/login_cubit/login_cubit.dart';
 import 'package:chat_app/Pages/cubits/register_cubit/register_cubit.dart';
 import 'package:chat_app/Pages/landing_page.dart';
@@ -31,6 +32,10 @@ class TelosApp extends StatelessWidget {
         ),
         BlocProvider<RegisterCubit>(
           create: (context) => RegisterCubit(),
+
+        ),
+        BlocProvider<ChatCubit>(
+          create: (context) => ChatCubit(),
         ),
       ],
       child: MaterialApp(
@@ -41,7 +46,7 @@ class TelosApp extends StatelessWidget {
         // ),
         routes: {
           LoginPage.id: (context) => LoginPage(),
-          RegisterPage.id: (context) => const RegisterPage(),
+          RegisterPage.id: (context) =>  RegisterPage(),
           LandingPage.id: (context) => const LandingPage(),
         },
         initialRoute: LoginPage.id,
