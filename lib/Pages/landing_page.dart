@@ -73,10 +73,7 @@ class LandingPage extends StatelessWidget {
                     
 
                       data: Theme.of(context).copyWith(
-                        colorScheme: ThemeData
-                            .light()
-                            .colorScheme
-                            .copyWith(
+                        colorScheme: ThemeData.light().colorScheme.copyWith(
                               primary: kPrimaryColor,
                             ),
                       ),

@@ -2,16 +2,18 @@ import 'package:chat_app/constants.dart';
 import 'package:flutter/material.dart';
 
 class CustomTextFormField extends StatefulWidget {
-  CustomTextFormField({
+  const CustomTextFormField({
     super.key,
     this.hintText,
     this.onChanged,
     this.obscureText = false,
+    this.controller,
   });
 
   final String? hintText;
   final Function(String)? onChanged;
-  final bool? obscureText;
+  final bool obscureText;
+  final TextEditingController? controller;
 
   @override
   State<CustomTextFormField> createState() => _CustomTextFormFieldState();
@@ -23,7 +25,7 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
   @override
   void initState() {
     super.initState();
-    _obscureText = widget.obscureText ?? false;
+    _obscureText = widget.obscureText;
   }
 
   @override
@@ -31,10 +33,11 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
     return Theme(
       data: Theme.of(context).copyWith(
         colorScheme: ThemeData.light().colorScheme.copyWith(
-          primary: kPrimaryColor,
-        ),
+              primary: kPrimaryColor,
+            ),
       ),
       child: TextFormField(
+        controller: widget.controller, // ✅ IMPORTANT
         validator: (value) {
           if (value == null || value.isEmpty) {
             return 'This field cannot be empty';
@@ -47,7 +50,7 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
         onChanged: widget.onChanged,
         decoration: InputDecoration(
           hintText: widget.hintText,
-          suffixIcon: (widget.obscureText == true)
+          suffixIcon: widget.obscureText
               ? GestureDetector(
                   onTap: () {
                     setState(() {
@@ -74,7 +77,8 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
             borderSide: BorderSide(color: kPrimaryColor),
             borderRadius: BorderRadius.circular(8.0),
           ),
-          hintStyle: const TextStyle(color: Color.fromARGB(255, 150, 150, 150)),
+          hintStyle:
+              const TextStyle(color: Color.fromARGB(255, 150, 150, 150)),
         ),
       ),
     );

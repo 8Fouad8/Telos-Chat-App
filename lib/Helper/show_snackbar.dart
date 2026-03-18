@@ -6,4 +6,3 @@ void showSnackBar(BuildContext context, String message) {
     ),
   );
 }
-
